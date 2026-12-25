@@ -14,3 +14,6 @@ doc/
 
 # Local AI agent settings
 .claude/settings.local.json
+
+# Production snapshot taken from Railway (database dump and secrets): never commit
+deploy/railway-snapshot/
